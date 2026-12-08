@@ -32,7 +32,7 @@ click==8.5.1
     # via uvicorn
 docutils==0.23.1
     # via nicegui
-fastapi==0.165.1
+fastapi==0.165.2
     # via nicegui
 frozenlist==1.8.0
     # via
@@ -102,7 +102,7 @@ pyyaml==6.0.4
     # via uvicorn
 simple-websocket==1.1.0
     # via python-engineio
-sqlalchemy==2.1.9
+sqlalchemy==2.1.10
     # via tracker (src/pyproject.toml)
 starlette==1.10.0
     # via
