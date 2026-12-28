@@ -32,7 +32,7 @@ click==8.5.1
     # via uvicorn
 docutils==0.23.2
     # via nicegui
-fastapi==0.168.4
+fastapi==0.168.5
     # via nicegui
 frozenlist==1.8.0
     # via
@@ -90,7 +90,7 @@ python-dotenv==1.2.4
     # via
     #   nicegui
     #   uvicorn
-python-engineio==4.15.3
+python-engineio==4.16.0
     # via
     #   nicegui
     #   python-socketio
@@ -100,7 +100,7 @@ python-socketio==5.20.0
     # via nicegui
 pyyaml==6.0.5
     # via uvicorn
-simple-websocket==1.2.1
+simple-websocket==1.2.2
     # via python-engineio
 sqlalchemy==2.1.10
     # via tracker (src/pyproject.toml)
